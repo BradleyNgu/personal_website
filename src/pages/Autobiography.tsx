@@ -25,7 +25,7 @@ const sections: AboutSection[] = [
   {
     id: '4',
     title: 'Achievements',
-    content: '🥇 1st Place at uOttaHack 8 (Thales: Northern Shield, Maritime Strategy Simulator Challenge) - $400 prize\n🥈 2nd Place at uOttaHack 7 (Best Use of Starknet) - $2,200 prize\n 🏆 1st place for uOttawa x Carleton Collaboration at Hack the Hill II - $300 prize\n🏆 Challenge Winner at cuHacking 6 - $300 prize\n🏆 Winner at SolutionHacks 2025 - $200 prize',
+    content: '1st Place at uOttaHack 8 (Thales: Northern Shield, Maritime Strategy Simulator Challenge) - $400 prize\n2nd Place at uOttaHack 7 (Best Use of Starknet) - $2,200 prize\n 1st place for uOttawa x Carleton Collaboration at Hack the Hill II - $300 prize\n Challenge Winner at cuHacking 6 - $300 prize\n Winner at SolutionHacks 2025 - $200 prize',
   },
   {
     id: '5',

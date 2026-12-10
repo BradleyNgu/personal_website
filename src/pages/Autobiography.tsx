@@ -10,7 +10,7 @@ const sections: AboutSection[] = [
   {
     id: '1',
     title: 'About Me',
-    content: 'Hi! I\'m Bradley Nguyen, a Computer Science student at Carleton University pursuing a Bachelor\'s degree in the Honours Co-op program with a Software Engineering stream. I\'m passionate about building IoT systems and software/hardware solutions that solve real-world problems. Outside of school, I do a lot of hackathons on the side, in which I have won over $3,000 in prizes competing against 1000+ participants. Other than working with tech, I\'m interested in F1, sim racing, and playing volleyball.',
+    content: 'Hi! I\'m Bradley Nguyen, a Computer Science student at Carleton University. I\'m passionate about building IoT systems and software/hardware solutions that solve real-world problems. Outside of school, I do a lot of hackathons on the side, in which I have won over $3,000 in prizes competing against 1000+ participants. Other than working with tech, I\'m interested in F1, sim racing, and playing volleyball.',
   },
   {
     id: '2',

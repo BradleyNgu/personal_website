@@ -47,8 +47,6 @@ NOTES
 - If eggs worry you, use pasteurized eggs or a cooked zabaglione.
 - Leftovers keep ~2–3 days in the fridge.
 - Best enjoyed while debugging CSS.
-
-~ Bradley's secret recipe.txt
 `
 
 export const TIRAMISU_RECIPE_LINES = TIRAMISU_RECIPE.split('\n')
